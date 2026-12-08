@@ -1,0 +1,1062 @@
+{
+  "publications": [
+    {
+      "name": "USA Hockey",
+      "magazines": [
+        {
+          "id": 1,
+          "title": "The Golden Anniversary for a Silver Medal-Winning Team",
+          "publication": "USA Hockey",
+          "publicationDate": "January 2022",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2022_1(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2022_1(2).jpg"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/USA Hockey/2022_1(3).jpg"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/USA Hockey/2022_1(4).jpg"
+            },
+            {
+              "pageNumber": 5,
+              "image": "images/magazines/USA Hockey/2022_1(5).jpg"
+            },
+            {
+              "pageNumber": 6,
+              "image": "images/magazines/USA Hockey/2022_1(6).jpg"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Honoring the Heroes & History of USA Hockey",
+          "publication": "USA Hockey",
+          "publicationDate": "September 2022",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2022_9(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Changing the Complexion of the Game",
+          "publication": "USA Hockey",
+          "publicationDate": "January 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_1(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Hobey Baker: The History of a Hockey Hero",
+          "publication": "USA Hockey",
+          "publicationDate": "March 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_3(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Lord Stanley's Cup: Hockey's Holy Grail",
+          "publication": "USA Hockey",
+          "publicationDate": "May 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_5(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_5(2).jpg"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/USA Hockey/2023_5(3).jpg"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/USA Hockey/2023_5(4).jpg"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Q&A with Joe Bertagna: Goalie Issue",
+          "publication": "USA Hockey",
+          "publicationDate": "June 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_5a(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_5a(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "Origins of Off-Ice Training",
+          "publication": "USA Hockey",
+          "publicationDate": "August 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_8(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "A Warrior's Legacy Lives On",
+          "publication": "USA Hockey",
+          "publicationDate": "November 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_9(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_9(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "title": "Advanced Degrees of Learning",
+          "publication": "USA Hockey",
+          "publicationDate": "October 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_10(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_10(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Finding Her Way",
+          "publication": "USA Hockey",
+          "publicationDate": "January 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_1(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Patty Kaz: Honoring Character & Integrity in Women's College Hockey",
+          "publication": "USA Hockey",
+          "publicationDate": "March 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_3(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Working Overtime",
+          "publication": "USA Hockey",
+          "publicationDate": "April 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_4(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Golden Goalies",
+          "publication": "USA Hockey",
+          "publicationDate": "June 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_6(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "title": "The Rich History of the Calder Cup",
+          "publication": "USA Hockey",
+          "publicationDate": "May 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_5a(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2024_5a(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "Olympic Journeys",
+          "publication": "USA Hockey",
+          "publicationDate": "July 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_7(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2024_7(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Voices of College Hockey",
+          "publication": "USA Hockey",
+          "publicationDate": "March 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2025_3(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2025_3(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Olympic Flashback",
+          "publication": "USA Hockey",
+          "publicationDate": "February 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2026_2(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2026_2(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "The Hockey Mom: Where Would We Be Without Her?",
+          "publication": "USA Hockey",
+          "publicationDate": "October 2022",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2022_10(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "Celebrating USA Hockey's Native American Olympics History",
+          "publication": "USA Hockey",
+          "publicationDate": "November 2022",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2022_11(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "Where the Streets Had a Name",
+          "publication": "USA Hockey",
+          "publicationDate": "April 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_4(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "title": "Often Unsung, Always Unwavering",
+          "publication": "USA Hockey",
+          "publicationDate": "June 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_6(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_6(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "title": "Summer Skating with a Purpose",
+          "publication": "USA Hockey",
+          "publicationDate": "July 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_7(1).jpg"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "title": "Dr. George Nagabads Leaves Lasting Legacy on the Game",
+          "publication": "USA Hockey",
+          "publicationDate": "September 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2023_9a(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2023_9a(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "75 Years of Clean Ice: Zamboni",
+          "publication": "USA Hockey",
+          "publicationDate": "November 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2024_11(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2024_11(2).jpg"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "title": "From Rivals to Friends",
+          "publication": "USA Hockey",
+          "publicationDate": "May 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/USA Hockey/2026_5(1).jpg"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/USA Hockey/2026_5(2).jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oswego County Business Magazine",
+      "magazines": [
+        {
+          "id": 1,
+          "title": "Vona's Restaurant: Third Generation Now in Charge'",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2023_8(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2023_8(2).png"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Putting Smiles on Faces",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2023",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2023_8a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2023_8a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2023_8a(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2023_8a(4).png"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "The Path of Totality Traverses Through Oswego",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "February 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_2(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_2(2).png"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "The Port City Hosts NYS Outdoor Writers Association",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "April 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_4(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_4(2).png"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "America's Cooking Onion'",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "April 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_4a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_4a(2).png"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Former Oklahoma Governor, Mary Fallins, Finds Solace in the Port City",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_8(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_8(2).png"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "Battle Island: More Than Just a Golf Course",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_8a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_8a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2024_8a(3).png"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "Landmark Business Still Serving Trerats Around 'The Loop'",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_8b(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_8b(2).png"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "title": "Play Ball!",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_8c(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_8c(2).png"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Oswego Bread Finds Consumers Across the Globe",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "October 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_10(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_10(2).png"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Ontario Orchards: One of the Largest and Most Complete Farm Markets in CNY Celebrates 60 Years in Operations",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "October 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_10a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_10a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2024_10a(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2024_10a(4).png"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "title": "Oswego Music Scene Rich History with 'The Billionaires' and 'Frostbit Blue'",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_12(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_12(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2024_12(3).png"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Mind, Body, Breath, and Spirit Connect at Blossom Yoga",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_12a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_12a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2024_12a(3).png"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "title": "Oswego Minor Hockey Association: Group Celebrates 60 Years on Ice",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2024",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2024_12b(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2024_12b(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2024_12b(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2024_12b(4).png"
+            },
+            {
+              "pageNumber": 5,
+              "image": "images/magazines/OCBM/2024_12b(5).png"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "The Storied History of SUNY Oswego Women's Hockey",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "February 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_2(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_2(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_2(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2025_2(4).png"
+            },
+            {
+              "pageNumber": 5,
+              "image": "images/magazines/OCBM/2025_2(5).png"
+            },
+            {
+              "pageNumber": 6,
+              "image": "images/magazines/OCBM/2025_2(6).png"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Caraccioli Brothers: Tom and Jerry Launch Nerw Book on Hockey",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "April 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_4(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_4(2).png"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Mimi's Drive-In in Fulton: Mainstream Mainstay",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "May 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_4a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_4a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_4a(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2025_4a(4).png"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "Fulton WWII Veteran Recognized",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "June 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_6(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_6(2).png"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "Meet the New Publisher, Mandy Lawrence",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "June 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_6a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_6a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_6a(3).png"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "51 Years Later, Self-Made Vashaw Enjoys Golden Days",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8(2).png"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "title": "Wade's Diner: Serving Breakfast for Nearly 9 Decades",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8a(2).png"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "title": "The Lake Guardian Visits the Port City",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8b(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8b(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_8b(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2025_8b(4).png"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "title": "The Oswego Lighthouse Shines Brighter Than Ever",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8c(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8c(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_8c(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2025_8c(4).png"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "Local Drive-Ins Offer a Trip Back in Time",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8d(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8d(2).png"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "title": "Harriet Tubman's, Underground Railroad Has Roots in Oswego",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_8e(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_8e(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_8e(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2025_8e(4).png"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "title": "The Business of Weather: Effects of Major Weather Episodes",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_12(1).png"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "title": "Hillside Commons in Oswego",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2025",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2025_12a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2025_12a(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2025_12a(3).png"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "title": "Angelica, The Influencer: New Book",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "December 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_12b(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_12b(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2026_12b(3).png"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "title": "Usherwood Office Technology Celebrates Golden Anniversary",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "February 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_2(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_2(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2026_2(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2026_2(4).png"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "title": "Trivia Nights Draw Crowd to Local Eateries",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "April 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_4(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_4(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2026_4(3).png"
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "title": "Bang! Thump!! Boom!!! Potholes...UGH!!!",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "June 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_6(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_6(2).png"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "title": "Colloca Estate Winery: The Journey that Lead Chris Colloca to Start a Highly Succesful Business in Gair Haven",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_8(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_8(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2026_8(3).png"
+            },
+            {
+              "pageNumber": 4,
+              "image": "images/magazines/OCBM/2026_8(4).png"
+            },
+            {
+              "pageNumber": 5,
+              "image": "images/magazines/OCBM/2026_8(5).png"
+            },
+            {
+              "pageNumber": 6,
+              "image": "images/magazines/OCBM/2026_8(6).png"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "title": "Birthplace of Oz Sits in CNY",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_8a(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_8a(2).png"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "title": "Rudy's of Lake Ontario Celebrates 80 Years of Oswego Tradition",
+          "publication": "Oswego County Business Magazine",
+          "publicationDate": "August 2026",
+          "pages": [
+            {
+              "pageNumber": 1,
+              "image": "images/magazines/OCBM/2026_8b(1).png"
+            },
+            {
+              "pageNumber": 2,
+              "image": "images/magazines/OCBM/2026_8b(2).png"
+            },
+            {
+              "pageNumber": 3,
+              "image": "images/magazines/OCBM/2026_8b(3).png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
